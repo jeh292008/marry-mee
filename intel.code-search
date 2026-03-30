@@ -1,0 +1,48 @@
+# Query: <!DOCTYPE html>\n<html lang="en">\n\n<head>\n    <meta charset="UTF-8">\n    <link rel="stylesheet" href="style.css" />\n    <title>Marriage Proposal</title>\n    <meta name="viewport" content="width=device-width, initial-scale=1.0">\n\n    <link rel="preconnect" href="https://fonts.googleapis.com">\n    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n    <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap" rel="stylesheet">\n    <title>Document</title>\n</head>\n\n<body>\n    <!-- Envelope Screen -->\n    <div id="envelope-container">\n        <img src="envelope.jpg" alt="Envelope" id="envelope" />\n        <p>✮ Letter For You ✮</p>\n    </div>\n\n    <!-- Letter Screen -->\n    <div id="letter-container">\n        <div class="letter-window">\n            <h1 id="letter-title">Will You Marry Me?</h1>\n\n            <img src="catfav.gif" class="cat" id="letter-cat" />\n\n            <div class="buttons" id="letter-buttons">\n                <img src="yes.jpg" class="btn yes-btn" alt="yes" />\n\n                <div class="no-wrapper">\n                    <img src="no.jpg" class="btn no-btn" alt="No" />\n                </div>\n            </div>\n            <p id="final-text" class="final-text" style="display: none">\n                <strong>Marriage Date:</strong> Meow Cafe at 8pm. Dress with loveee\n            </p>\n\n        </div>\n        <script src="script.js"></script>\n        https://github.com/jeh292008/Marriage-.git\n        echo "# Marriage-" >> README.md\ngit init\ngit add README.md\ngit commit -m "first commit"\ngit branch -M main\ngit remote add origin https://github.com/jeh292008/Marriage-.git\ngit push -u origin main
+# ContextLines: 1
+
+1 result - 1 file
+
+C:\Users\lenovo\index.html:
+   1: <!DOCTYPE html>
+   2: <html lang="en">
+   3: 
+   4: <head>
+   5:     <meta charset="UTF-8">
+   6:     <link rel="stylesheet" href="style.css" />
+   7:     <title>Marriage Proposal</title>
+   8:     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   9: 
+  10:     <link rel="preconnect" href="https://fonts.googleapis.com">
+  11:     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  12:     <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap" rel="stylesheet">
+  13:     <title>Document</title>
+  14: </head>
+  15: 
+  16: <body>
+  17:     <!-- Envelope Screen -->
+  18:     <div id="envelope-container">
+  19:         <img src="envelope.jpg" alt="Envelope" id="envelope" />
+  20:         <p>✮ Letter For You ✮</p>
+  21:     </div>
+  22: 
+  23:     <!-- Letter Screen -->
+  24:     <div id="letter-container">
+  25:         <div class="letter-window">
+  26:             <h1 id="letter-title">Will You Marry Me?</h1>
+  27: 
+  28:             <img src="catfav.gif" class="cat" id="letter-cat" />
+  29: 
+  30:             <div class="buttons" id="letter-buttons">
+  31:                 <img src="yes.jpg" class="btn yes-btn" alt="yes" />
+  32: 
+  33:                 <div class="no-wrapper">
+  34:                     <img src="no.jpg" class="btn no-btn" alt="No" />
+  35:                 </div>
+  36:             </div>
+  37:             <p id="final-text" class="final-text" style="display: none">
+  38:                 <strong>Marriage Date:</strong> Meow Cafe at 8pm. Dress with loveee
+  39:             </p>
+  40: 
+  41:         </div>
+  42:         <script src="script.js"></script>
